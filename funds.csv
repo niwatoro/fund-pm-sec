@@ -1,0 +1,327 @@
+fund,family,split
+EIVAX,Allspring,dev
+EKJAX,Allspring,dev
+EKOAX,Allspring,dev
+EVSAX,Allspring,dev
+EVUAX,Allspring,dev
+SCSAX,Allspring,dev
+STNFX,Allspring,dev
+WFDDX,Allspring,dev
+WFEIX,Allspring,dev
+WFSTX,Allspring,dev
+WGFCX,Allspring,dev
+WOFDX,Allspring,dev
+ACFOX,American Century,dev
+AFDIX,American Century,dev
+ANONX,American Century,dev
+ASQIX,American Century,dev
+ASVIX,American Century,dev
+BEQGX,American Century,dev
+BIGRX,American Century,dev
+BULIX,American Century,dev
+REACX,American Century,dev
+TWCIX,American Century,dev
+TWCUX,American Century,dev
+TWHIX,American Century,dev
+CAAPX,Ariel,dev
+CCAFX,Calvert,dev
+CCVAX,Calvert,dev
+CSIEX,Calvert,dev
+DCUAX,DWS,dev
+DESRX,DWS,dev
+KDHAX,DWS,dev
+KTCIX,DWS,dev
+RRRAX,DWS,dev
+SDGAX,DWS,dev
+SGGAX,DWS,dev
+SSDIX,DWS,dev
+SUHAX,DWS,dev
+SUWAX,DWS,dev
+DFEOX,Dimensional,dev
+DFFVX,Dimensional,dev
+DFQTX,Dimensional,dev
+DFREX,Dimensional,dev
+DFSCX,Dimensional,dev
+DFSTX,Dimensional,dev
+DFSVX,Dimensional,dev
+DFUSX,Dimensional,dev
+DFVEX,Dimensional,dev
+DURPX,Dimensional,dev
+DODGX,Dodge & Cox,dev
+FCEUX,Franklin Templeton,dev
+FKDNX,Franklin Templeton,dev
+FRDAX,Franklin Templeton,dev
+FREEX,Franklin Templeton,dev
+FRSGX,Franklin Templeton,dev
+FSGRX,Franklin Templeton,dev
+FVRMX,Franklin Templeton,dev
+PMVAX,Franklin Templeton,dev
+PNOPX,Franklin Templeton,dev
+PNSAX,Franklin Templeton,dev
+POGAX,Franklin Templeton,dev
+PSLAX,Franklin Templeton,dev
+HFMCX,Hartford,dev
+HGHAX,Hartford,dev
+HGOAX,Hartford,dev
+HIASX,Hartford,dev
+HIMCX,Hartford,dev
+HMVAX,Hartford,dev
+HQIAX,Hartford,dev
+HSLAX,Hartford,dev
+HSMAX,Hartford,dev
+HSTAX,Hartford,dev
+SCUVX,Hartford,dev
+SMDVX,Hartford,dev
+ACGIX,Invesco,dev
+ACSTX,Invesco,dev
+GGHCX,Invesco,dev
+GTSAX,Invesco,dev
+IARAX,Invesco,dev
+IAUTX,Invesco,dev
+LCEAX,Invesco,dev
+MLPEX,Invesco,dev
+MLPRX,Invesco,dev
+OSPPX,Invesco,dev
+SPMHX,Invesco,dev
+VADCX,Invesco,dev
+HLIEX,JPMorgan,dev
+JDESX,JPMorgan,dev
+JDSCX,JPMorgan,dev
+JMVSX,JPMorgan,dev
+JPDEX,JPMorgan,dev
+JPFAX,JPMorgan,dev
+JSCSX,JPMorgan,dev
+JUEAX,JPMorgan,dev
+SEEGX,JPMorgan,dev
+VGIIX,JPMorgan,dev
+VSEIX,JPMorgan,dev
+VSNGX,JPMorgan,dev
+LAFFX,Lord Abbett,dev
+LAGWX,Lord Abbett,dev
+LAMAX,Lord Abbett,dev
+LAMGX,Lord Abbett,dev
+LAVLX,Lord Abbett,dev
+LCFLX,Lord Abbett,dev
+LDFVX,Lord Abbett,dev
+LFVAX,Lord Abbett,dev
+LGLAX,Lord Abbett,dev
+LMGAX,Lord Abbett,dev
+LRSCX,Lord Abbett,dev
+LVOAX,Lord Abbett,dev
+NBGNX,Neuberger Berman,dev
+NBHAX,Neuberger Berman,dev
+NBMIX,Neuberger Berman,dev
+NBRIX,Neuberger Berman,dev
+NBSRX,Neuberger Berman,dev
+NGUAX,Neuberger Berman,dev
+NMANX,Neuberger Berman,dev
+NMUAX,Neuberger Berman,dev
+NPRTX,Neuberger Berman,dev
+LGILX,Schwab,dev
+SWANX,Schwab,dev
+SWDSX,Schwab,dev
+SWHFX,Schwab,dev
+SWLSX,Schwab,dev
+SWSCX,Schwab,dev
+OTCFX,T. Rowe Price,dev
+PRDSX,T. Rowe Price,dev
+PREFX,T. Rowe Price,dev
+PRMTX,T. Rowe Price,dev
+PRWAX,T. Rowe Price,dev
+RPMGX,T. Rowe Price,dev
+TILCX,T. Rowe Price,dev
+TPLGX,T. Rowe Price,dev
+TQSMX,T. Rowe Price,dev
+TRBCX,T. Rowe Price,dev
+TRSSX,T. Rowe Price,dev
+TRVLX,T. Rowe Price,dev
+GPAFX,Victory / USAA,dev
+MAIMX,Victory / USAA,dev
+MAISX,Victory / USAA,dev
+MGOAX,Victory / USAA,dev
+MNNAX,Victory / USAA,dev
+RSDGX,Victory / USAA,dev
+RSPFX,Victory / USAA,dev
+SSGSX,Victory / USAA,dev
+USAAX,Victory / USAA,dev
+USISX,Victory / USAA,dev
+USSCX,Victory / USAA,dev
+VETAX,Victory / USAA,dev
+ABASX,AB,test
+ABVAX,AB,test
+ADGAX,AB,test
+AGRFX,AB,test
+APGAX,AB,test
+AUIAX,AB,test
+AUUYX,AB,test
+CABDX,AB,test
+CHCLX,AB,test
+QUASX,AB,test
+SCAVX,AB,test
+WPSGX,AB,test
+BARAX,Baron,test
+BDFFX,Baron,test
+BFGFX,Baron,test
+BFTHX,Baron,test
+BGRFX,Baron,test
+BIOPX,Baron,test
+BPTRX,Baron,test
+BREFX,Baron,test
+BRIFX,Baron,test
+BSCFX,Baron,test
+BDSIX,BlackRock,test
+CMGIX,BlackRock,test
+CMVIX,BlackRock,test
+PSGIX,BlackRock,test
+SHSSX,BlackRock,test
+STSEX,BlackRock,test
+CMUAX,Columbia,test
+CREAX,Columbia,test
+CSMIX,Columbia,test
+CZMSX,Columbia,test
+CZMVX,Columbia,test
+INDZX,Columbia,test
+INUTX,Columbia,test
+LBSAX,Columbia,test
+NMIAX,Columbia,test
+RDLAX,Columbia,test
+SHGTX,Columbia,test
+SLMCX,Columbia,test
+FAGAX,Fidelity,test
+FBCGX,Fidelity,test
+FBSOX,Fidelity,test
+FGKFX,Fidelity,test
+FIFNX,Fidelity,test
+FMFMX,Fidelity,test
+FSBDX,Fidelity,test
+FSELX,Fidelity,test
+FSMVX,Fidelity,test
+FSSFX,Fidelity,test
+FSTCX,Fidelity,test
+FTQGX,Fidelity,test
+GCRIX,Goldman Sachs,test
+GCSIX,Goldman Sachs,test
+GCTIX,Goldman Sachs,test
+GITIX,Goldman Sachs,test
+GREIX,Goldman Sachs,test
+GSATX,Goldman Sachs,test
+GSELX,Goldman Sachs,test
+GSLIX,Goldman Sachs,test
+GSMCX,Goldman Sachs,test
+GSPIX,Goldman Sachs,test
+GSSIX,Goldman Sachs,test
+MMSMX,Goldman Sachs,test
+JAAGX,Janus Henderson,test
+JAENX,Janus Henderson,test
+JAGIX,Janus Henderson,test
+JAGRX,Janus Henderson,test
+JAGTX,Janus Henderson,test
+JAMRX,Janus Henderson,test
+JAMVX,Janus Henderson,test
+JAVTX,Janus Henderson,test
+JGLTX,Janus Henderson,test
+JMIVX,Janus Henderson,test
+JSVAX,Janus Henderson,test
+JVSAX,Janus Henderson,test
+BMSFX,MFS,test
+BRSDX,MFS,test
+BRUDX,MFS,test
+BRWAX,MFS,test
+MFEGX,MFS,test
+MFRFX,MFS,test
+MITTX,MFS,test
+MRGAX,MFS,test
+MUEAX,MFS,test
+MVCAX,MFS,test
+NDVAX,MFS,test
+OTCAX,MFS,test
+DCCAX,Macquarie,test
+DDVAX,Macquarie,test
+DEVLX,Macquarie,test
+DFCIX,Macquarie,test
+DSGDX,Macquarie,test
+FGIPX,Macquarie,test
+FIUSX,Macquarie,test
+FIUTX,Macquarie,test
+FRCEX,Macquarie,test
+NEFJX,Natixis,test
+NEFSX,Natixis,test
+VNSAX,Natixis,test
+VNVAX,Natixis,test
+EMGRX,Nuveen / TIAA,test
+FFEIX,Nuveen / TIAA,test
+FREAX,Nuveen / TIAA,test
+FRSLX,Nuveen / TIAA,test
+FSCAX,Nuveen / TIAA,test
+NELAX,Nuveen / TIAA,test
+NSBAX,Nuveen / TIAA,test
+TIGRX,Nuveen / TIAA,test
+TIMVX,Nuveen / TIAA,test
+TLGQX,Nuveen / TIAA,test
+TLGWX,Nuveen / TIAA,test
+TPWCX,Nuveen / TIAA,test
+PJEAX,PGIM,test
+PTMAX,PGIM,test
+SPRAX,PGIM,test
+SUVAX,PGIM,test
+PARMX,Parnassus,test
+PARNX,Parnassus,test
+PARWX,Parnassus,test
+PRBLX,Parnassus,test
+CVFCX,Pioneer,test
+PCGRX,Pioneer,test
+PEQIX,Pioneer,test
+PGOFX,Pioneer,test
+PIGFX,Pioneer,test
+PIMAX,Pioneer,test
+PINDX,Pioneer,test
+PIODX,Pioneer,test
+PIOTX,Pioneer,test
+CMNWX,Principal,test
+PCRSX,Principal,test
+PEDGX,Principal,test
+PESAX,Principal,test
+PHASX,Principal,test
+PJARX,Principal,test
+PMDAX,Principal,test
+PMPRX,Principal,test
+PMSBX,Principal,test
+PNASX,Principal,test
+PRAEX,Principal,test
+PSABX,Principal,test
+CAVAX,SEI,test
+SCPAX,SEI,test
+SECAX,SEI,test
+SEHAX,SEI,test
+SETAX,SEI,test
+SLPAX,SEI,test
+SMVIX,SEI,test
+SPGIX,SEI,test
+SPWIX,SEI,test
+STMSX,SEI,test
+SVYAX,SEI,test
+TMLCX,SEI,test
+VASIX,Vanguard,test
+VASVX,Vanguard,test
+VDIGX,Vanguard,test
+VGSTX,Vanguard,test
+VHCOX,Vanguard,test
+VMGRX,Vanguard,test
+VMNFX,Vanguard,test
+VPCCX,Vanguard,test
+VPMCX,Vanguard,test
+VSEQX,Vanguard,test
+VTCLX,Vanguard,test
+VTMSX,Vanguard,test
+AZBAX,Virtus,test
+PCVAX,Virtus,test
+PKSAX,Virtus,test
+PNBAX,Virtus,test
+PSGAX,Virtus,test
+PSTAX,Virtus,test
+RMDAX,Virtus,test
+SAGAX,Virtus,test
+SASVX,Virtus,test
+STCIX,Virtus,test
+SVIIX,Virtus,test
+VKSAX,Virtus,test

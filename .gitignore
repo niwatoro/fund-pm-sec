@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+raw/
+samples.npz
+warm*/model.npz
+result/
+rerun*/
