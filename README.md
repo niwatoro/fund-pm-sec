@@ -6,7 +6,7 @@
 
 - summary.csv に3四半期、2種類の正解、合計6行の結果があります。pm、corr、sharpe、warm_pm は正答率（%）です。
 - fit2025/test/ranking.csv で left 列を FSELX などで絞ると他社ファンドの候補が表示されます。pm は潜在構成比の重なり（0〜1）です。truth は後日報告された資産配分の重複率（0〜1）で、check_2026Q1_stock.csv などにあります。後日の同日比較に使える相手はランキング全体の一部です。
-- walkthrough.ipynb は結果の閲覧と検算用です。Jupyter は必要に応じて別途導入してください。
+- [walkthrough.ipynb](walkthrough.ipynb) でファンドを選び、結果を閲覧・検算できます。起動方法は下の「再実行」にあります。
 
 ## 何を計測したか
 
@@ -36,38 +36,54 @@
 
 ## 再実行
 
-クローンしたリポジトリのルートフォルダで実行します。Python 3.12 で確認済みです。
+[uv](https://docs.astral.sh/uv/getting-started/installation/) をインストールし、リポジトリのルートで次のコマンドを実行します。`.python-version` で Python 3.12 を選び、`uv sync --locked` で `uv.lock` に記録したバージョンを `.venv` にインストールします。`uv run` がこの仮想環境を自動で使います。
 
 ```bash
-python -m pip install -r requirements.txt
-python explore.py FSELX
-python explore.py PRBLX --result fit2024
-python verify.py
+uv sync --locked
+uv run --locked python explore.py FSELX
+uv run --locked python explore.py PRBLX --result fit2024
+uv run --locked python verify.py
 ```
 
-verify.py は学習・検証本数、締め切り、構成比の合計、行列の対称性、ペア数、順位正答率を確認し、summary.csv を再生成します。保存済みの学習標本を使い、検証用ファンドの推定から再実行する場合は以下を使います。出力は上書きされるので新しいコピーで実行してください。
+`verify.py` は学習・検証本数、締め切り、構成比の合計、行列の対称性、ペア数、順位正答率を確認し、`summary.csv` を再生成します。
+
+### ノートブックを開く
+
+JupyterLab と Python カーネルは任意の依存グループ `notebook` にまとめています。次のコマンドで追加インストールと起動ができます。
 
 ```bash
-python evaluate.py 2025 fit
-python evaluate.py 2024 fit
+uv run --locked --group notebook jupyter lab walkthrough.ipynb
+```
+
+### 評価と学習
+
+保存済みの学習標本を使い、検証用ファンドの推定から再実行する場合は以下を使います。出力は上書きされるので新しいコピーで実行してください。
+
+```bash
+uv run --locked python evaluate.py 2025 fit
+uv run --locked python evaluate.py 2024 fit
 ```
 
 学習から実行する場合は次のとおりです。通常の初期化と、学習時の最大尤度標本の近傍から始める感度分析を分けています。両方の判断年を指定できます。
 
 ```bash
-python train.py 2025
-python evaluate.py 2025 fit
-python train.py 2025 --warm
-python evaluate.py 2025 warm
+uv run --locked python train.py 2025
+uv run --locked python evaluate.py 2025 fit
+uv run --locked python train.py 2025 --warm
+uv run --locked python evaluate.py 2025 warm
 ```
 
-前回のCLIでも実データを使えます。新しいフォルダに保存する例です。
+学習と評価をまとめて行い、結果を新しいフォルダに保存するには、次のコマンドを実行します。
 
 ```bash
-python run.py --data dec2025 --k 8 --paper --out rerun2025
+uv run --locked python run.py --data dec2025 --k 8 --paper --out rerun2025
 ```
 
-データの再取得は任意です。fetch.py は curl と数GBのネットワーク転送を必要とします。SEC_USER_AGENT に実行者名と連絡先を設定し、SECのアクセス方針に従って新しいコピー上で python fetch.py を実行してください。アーカイブの一部はHTTP Rangeで取得するため、対応サーバー・ファイルシステムを使ってください。SECの更新により同梱データと差が生じることがあります。
+データの再取得は任意です。fetch.py は curl と数GBのネットワーク転送を必要とします。SEC_USER_AGENT に実行者名と連絡先を設定し、SECのアクセス方針に従って新しいコピー上で `uv run --locked python fetch.py` を実行してください。アーカイブの一部はHTTP Rangeで取得するため、対応サーバー・ファイルシステムを使ってください。SECの更新により同梱データと差が生じることがあります。
+
+### 依存関係を変更する場合
+
+通常の依存は `uv add`、ノートブック用の依存は `uv add --group notebook` で追加します。`pyproject.toml` と `uv.lock` を一緒にコミットしてください。`uv lock --check` で両ファイルの整合性を確認できます。
 
 ## 推定上の注意
 

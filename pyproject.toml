@@ -1,0 +1,21 @@
+[project]
+name = "fund-pm-sec"
+version = "0.1.0"
+description = "Partial membership models for comparing mutual funds using SEC Form N-PORT data"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "threadpoolctl>=3.1",
+]
+
+[dependency-groups]
+notebook = [
+    "ipykernel>=6",
+    "jupyterlab>=4",
+]
+
+[tool.uv]
+package = false
